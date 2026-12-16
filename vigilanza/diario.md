@@ -57,3 +57,4 @@ Una riga per ogni giro. Made in Italy
 - 2026-12-12 - firme: 10 - problemi: 0
 - 2026-12-13 - firme: 10 - problemi: 0
 - 2026-12-15 - firme: 10 - problemi: 0
+- 2026-12-16 - firme: 10 - problemi: 0
